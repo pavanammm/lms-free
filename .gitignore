@@ -1,0 +1,15 @@
+# Node
+node_modules
+.next
+out
+*.log
+.env
+.env.*
+# Go
+bin
+*.exe
+*.test
+# Misc
+.DS_Store
+.vscode
+.idea
